@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pavan25417.github.io/funngro-revamp/sitemap.xml
